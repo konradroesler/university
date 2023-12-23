@@ -1,0 +1,16 @@
+1)
+Compilerfehler 
+HelloWorld.java:4: error: ';' 
+System.out.println("Hello World")
+
+2)
+Compilerfehler
+HelloWorld.java:2: error: class HalloWelt is public, should be declared in a file named HalloWelt.java
+public class HalloWelt {
+
+3)
+Laufzeitfehler
+error: can't find main(String[]) method in class: HelloWorld
+
+4)
+Kein Fehler 
