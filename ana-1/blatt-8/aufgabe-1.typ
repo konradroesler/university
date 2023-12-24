@@ -85,4 +85,3 @@ $
 Betrachte den Fall $a_k = 1/k$. Dann ist $a_k$ die harmonische Reihe welche wie bereits bekannt divergiert. Im Falle $a_k > 1/k$ ist die Reihe $sum_(k=2)^infinity a_k$ dann Majorant der harmonsichen Reihe und divergiert auch.
 
 
-
