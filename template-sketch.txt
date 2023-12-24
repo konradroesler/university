@@ -28,4 +28,6 @@
 
 - inline / out-of-line for math
 
+- new page for new chapter?
 
+- table of contents 
