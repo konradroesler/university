@@ -31,3 +31,5 @@
 - new page for new chapter?
 
 - table of contents 
+
+- support some kind of drawing tool 
