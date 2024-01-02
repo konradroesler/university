@@ -30,6 +30,8 @@ So definieren wir eine bijektive Abbildung von $NN$ nach $B$. Daraus folgt, dass
 
 #bolditalic[Fall 1:] $M$ ist abzälbar 
 
+Wegen der Abzählbarkeit von $M$ existiert eine bijektive Abbildung zwischen $NN$ und $M$. Jedes Element in $M$ erhält so einen Index $n$.
+
 Definiere die Mengen $M_0, M_1$ wie folgt:
 $
 M_0 := {m in M | n mod 2 = 0, n "ist das Urbild von" m "unter der bijektiven Abbildung"} \
