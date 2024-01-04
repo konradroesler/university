@@ -6,7 +6,7 @@
 
 = Teilaufgabe a
 
-Bezeichne den Körper der rationalen Funktionen als $K := (W, +, dot)$ und definiere $M$ als Menge aller Funktionen $f: RR -> RR, x arrow.bar f(x) := p(x) / q(x) "mit" p, q in P[x]$.
+Bezeichne den Körper der rationalen Funktionen als $K := (W, +, dot)$ und definiere $W$ als Menge aller Funktionen $f: RR -> RR, x arrow.bar f(x) := p(x) / q(x) "mit" p, q in P[x]$.
 
 Definiere die Abbildungen
 $ 
@@ -99,22 +99,88 @@ Somit gelten die Distributivitätsgesetze für $(M, +, dot)$. Damit sind alle K�
 
 = Teilaufgabe b
 
-Definiere den Grad einer rationalen Funktion $f in W$ als die Differenz der Grade der Polynome $p, q in P[x]$ dessen Quotient $p/q$ die rationale Funktion $f$ bildet.
+Definiere den Grad einer rationalen Funktion $f in W$ als die Differenz der Grade der Polynome $p, q in P[x]$ dessen Quotient $p/q$ die rationale Funktion $f$ bildet. Wir betrachten für die Definition Anordnung zweier Funktionen den Quotienten aus dem Monom höchsten Gerades des Zählers und dem Monom höchsten Gerades des Nenners, denn dieser Quotient bestimmt den Grenzwert der rationalen Funktion. Für eine rationale Funktion $f in W$ gilt dann
+$
+f(x) = a(x)/b(x), space a, b in P[x] \
+f(x) = (a_0 + a_1 x + ... + a_n x^n)/(b_0 + b_1 x + ... + b_m x^m)
+$
+Dann wird im Kontext der Anordnung der Quotient 
+$
+(a_n x^n)/(b_m x^m) := L_f
+$
+betrachet. 
 
 Definiere die Relationen 
 
 $
-< space.thin &:= {(f, g) in W times W | ("Grad" f < "Grad" g) or ("Grad" f = "Grad" g and lim f < lim g)} \
-= space.thin &:= {(f, g) in W times W | "Grad" f = "Grad" g and lim f = lim g } \
-> space.thin &:= {(f, g) in W times W | ("Grad" f > "Grad" g) or ("Grad" f = "Grad" g and lim f > lim g)}
+< space.thin &:= {(f, g) in W times W | "wie unten definiert" } \
+= space.thin &:= {(f, g) in W times W | "wie unten definiert" } \
+> space.thin &:= {(f, g) in W times W | "wie unten definiert" }
 $
+
+Zwei rationale Funktionen $f, g in W$ sind genau dann gleich, wenn $f(x) = g(x), space.thin forall x in RR$ gilt. 
+
+Für zwei rationale Funktionen $f, g in W backslash {0}$ gilt $f < g$, wenn 
+#box(width: 100%, inset: (left: 1cm, right: 1cm), [
+  1. $"Grad" f < "Grad" g and L_g > 0, forall x in RR^+$ 
+  2. $"Grad" f = "Grad" g and L_g / L_f > 1, exists space.sixth x_0 in RR: forall space.sixth x >= x_0$
+  3. $"Grad" f > "Grad" g and L_f < 0, forall x in RR^+$
+])
+
+Für zwei rationale Funktionen $f, g in W backslash {0}$ gilt $f > g$, wenn
+#box(width: 100%, inset: (left: 1cm, right: 1cm), [
+  1. $"Grad" f < "Grad" g and L_g < 0, forall x in RR^+$ 
+  2. $"Grad" f = "Grad" g and L_f / L_g > 1, exists space.sixth x_0 in RR: forall space.sixth x >= x_0$
+  3. $"Grad" f > "Grad" g and L_f > 0, forall x in RR^+$
+])
+
+Für das Nullpolynom $0$ als Spezialfall gilt für $f in W$
+#box(width: 100%, inset: (left: 1cm, right: 1cm), [
+  1. $exists x_0 in RR: forall x > x_0: f(x) > 0 ==> 0 < f$
+  2. $exists x_0 in RR: forall x > x_0: f(x) < 0 ==> 0 > f$
+  3. $f(x) = 0 ==> f = 0$
+])
 
 = Teilaufgabe c
 
 Damit die Relation eine Anordnung liefert, müssen die Anordnungsaxiome gelten.
 
-#bold[O1. Trichotometrie:] $forall f, g in W: (f, g) in < or (f, g) in = or (f, g) in >$
+#bold[O1. Trichotometrie:] 
 
-Angenommen $(f, g) in.not < and (f, g) in.not =$ 
+Für $g in W, f != 0$ gilt
 
-$==> "Grad" f >= "Grad" g and lim f >= lim g and exists x in RR: f(x) != g(x) ==> $
+Die Anzahl der Nullstellen einer rationalen Funktion ist endlich, da die Anzahl der Nullstellen eines Polynoms ebenfalls endlich ist. D.h. sei $x_l$ die letze Nullstelle, dann muss für alle $x > x_l$ gelten: $f(x) > 0 or f(x) < 0$. Damit ist entweder die erste oder die zweite Bedingung erfüllt. 
+
+Für den Spezialfall, dass $f$ das Nullpolynom ist, ist der dritte Fall erfüllt.  
+
+#bold[O2. Abgeschlossenheit zu $+$:] Nehme $f, g in W$, für die gilt $0 < f$ und $0 < g$.
+
+Dann gilt $0 < f + g$. 
+
+Wähle $x_0 := max(x_0_f, x_0_g)$, dann gilt $f(x) > 0 and g(x) > 0$. Daraus folgt $f(x) + g(x) > 0$. Also gilt für alle $x > x_0: f(x) + g(x) > 0$. Aus unserer Definition der Relation folgt $f + g > 0$. 
+
+#bold[O3. Abgeschlossenheit zu $+$:] Nehme $f, g in W$, für die gilt $0 < f$ und $0 < g$.
+
+Dann gilt $0 < f dot g$.
+
+Wähle $x_0 := max(x_0_f, x_0_g)$, dann gilt $f(x) > 0 and g(x) >0$. Daraus folgt $f(x) dot g(x) > 0$. Also gilt für alle $x > x_0: f(x) dot g(x) > 0$. Aus unsere Definition der Relation folgt $f dot g > 0$.
+
+= Teilaufgabe d
+
+Wähle ein $f(x) = x$ und $g(x) = 1$, $f, g in W$. Es gilt 
+$
+f(x) > 0
+$
+Damit das archimedische Axiom gilt, muss gelten
+$
+f < g dot n
+$
+Also muss gelten: 
+$
+exists x_0 in RR: forall x > x_0: f(x) < g(x) dot n = 1 dot n = n
+$
+Sei $n$ also beliebig aber fest. Wähle dann $x = n + 1$. Dann gilt 
+$
+f(n+1) = n+1 > n = g(n+1) dot n
+$
+Mit diesem Gegenbeispiel, haben wir gezeigt, dass das Archimedische Axiom nicht immer gilt. Somit ist unser Körper nicht archimedisch angeordnet.
