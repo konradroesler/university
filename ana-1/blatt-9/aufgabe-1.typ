@@ -1,8 +1,10 @@
-#import "../utils.typ": italic, bolditalic
+#import "../utils.typ": italic, bolditalic, page_header
 
 #set document(title: "Übung 9, Aufgabe 1", author: "Konrad Rösler", date: datetime.today())
 
 #set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 9, Aufgabe 1", "Konrad Rösler")
 
 = Teilaufgabe a
 
@@ -23,8 +25,6 @@ Diese Nummerierung definiert eine bijektive Abbildung von $NN$ nach $A$. Deswege
 Wir beschreiben ein Verfahren, um eine bijektive Abbildung von $NN$ auf $B$ zu definieren. Dazu definieren wir den Begriff Stufe. Sei $(M, m)$ eine Stufe. Dann ist $M$ eine Menge und das erste Element dieser Stufe das Element $b_1_m$. Der Nachfolger eines Elements $b_i_j$ einer Stufe ist $b_(i+1)_(j-1)$. Elemente der Form $b_i_1$ oder $b_k_j$ besitzen keine Nachfolger. So hat jede Stufe endlich viele Elemente, die Elemente können also durchnummeriert werden. Nun werden alle Stufen der Reihe nach beginnend bei $m = 1$ in aufsteigender Reihenfolge durchnummeriert. 
 
 So definieren wir eine bijektive Abbildung von $NN$ nach $B$. Daraus folgt, dass $B$ abzählbar ist.
-
-#pagebreak()
 
 = Teilaufgabe c
 

@@ -1,8 +1,10 @@
-#import "../utils.typ": italic
+#import "../utils.typ": italic, page_header
 
 #set document(title: "Übung 9, Aufgabe 2", author: "Konrad Rösler", date: datetime.today())
 
 #set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 9, Aufgabe 2", "Konrad Rösler")
 
 = Teilaufgabe a
 
