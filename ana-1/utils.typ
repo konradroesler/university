@@ -54,7 +54,19 @@
   $wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide wide$
  ]
 
- #let circ = $op(circle.small)$
- #let oplus = $op(plus.circle)$
- #let otimes = $op(times.circle)$
- #let odot = $op(dot.circle)$
+#let circ = $op(circle.small)$
+#let oplus = $op(plus.circle)$
+#let otimes = $op(times.circle)$
+#let odot = $op(dot.circle)$
+
+#let page_header(title, author) = [
+  #align(center, text(size: 22pt)[#title])
+  
+  #align(center, text(size: 16pt)[#author])
+  
+  #align(center, text(size: 16pt)[#datetime.today().display("[day]. [month repr:long] [year]")])
+
+  #v(1cm)
+]
+
+
