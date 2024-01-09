@@ -17,7 +17,9 @@ abs(z+w)^2 + abs(z-w)^2 &= (z+w) overline((z+w))+(z-w)overline((z-w)) \
 &= 2(abs(z)^2 + abs(w)^2)
 $
 
-Geomertrische Bedeutung:
+Geometrische Bedeutung:
+
+Betrachtet man die komplexen Zahlen in einem kartesischen Koordinatensystem, so kann man mit den komplexen Zahlen $w, z$ ein Parrallelogram aufspannen. Dabei entspricht $z + w$ und $z - w$ den Diagonalen des Parallelogramms. Die Gleichung setzt also die Quadrate der vier Seiten des Parallelogramms gleich zu den Quadraten der beiden Diagonalen des Parallelogramms.
 
 = Teilaufgabe b
 
@@ -25,6 +27,7 @@ Sei $K$ die Menge aller komplexen Zahlen, welche innerhalb des Kreises liegen, d
 $
 K := {z in CC | abs(z - c) < R}
 $
+Betrachtet man die komplexe Zahlenebene in einem kartesischen Koordinatensysetm, beschreibt die Differenz zwischen $z$ und $c$ eine komplexe Zahl, welche von $z$ zu $c$ zeigt. Ist die Länge dieser komplexen Zahl kleiner als der Radius des Kreises, zeigt $z - c$ auf einen Punkt innerhalb des Kreises.
 
 = Teilaufabe c
 
@@ -55,4 +58,5 @@ z overline(z) - 2 sqrt(z overline(z) w overline(w)) + w overline(w) &<= (z-w)(ov
 0 &<= (z overline(w) + w overline(z))^2 \
 &checkmark
 $
+
 

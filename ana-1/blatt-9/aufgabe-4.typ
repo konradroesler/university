@@ -1,8 +1,10 @@
-#import "../utils.typ": italic, bold, bolditalic 
+#import "../utils.typ": italic, bold, bolditalic, page_header
 
 #set document(title: "Übung 9, Aufgabe 4", author: "Konrad Rösler", date: datetime.today())
 
 #set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 9, Aufgabe 4", "Konrad Rösler")
 
 = Teilaufgabe a
 
@@ -99,47 +101,16 @@ Somit gelten die Distributivitätsgesetze für $(M, +, dot)$. Damit sind alle K�
 
 = Teilaufgabe b
 
-Definiere den Grad einer rationalen Funktion $f in W$ als die Differenz der Grade der Polynome $p, q in P[x]$ dessen Quotient $p/q$ die rationale Funktion $f$ bildet. Wir betrachten für die Definition Anordnung zweier Funktionen den Quotienten aus dem Monom höchsten Gerades des Zählers und dem Monom höchsten Gerades des Nenners, denn dieser Quotient bestimmt den Grenzwert der rationalen Funktion. Für eine rationale Funktion $f in W$ gilt dann
-$
-f(x) = a(x)/b(x), space a, b in P[x] \
-f(x) = (a_0 + a_1 x + ... + a_n x^n)/(b_0 + b_1 x + ... + b_m x^m)
-$
-Dann wird im Kontext der Anordnung der Quotient 
-$
-(a_n x^n)/(b_m x^m) := L_f
-$
-betrachet. 
+Um eine Relation auf dem Körper der rationalen Funktionen zu definieren, wird das Verhalten der Funktion im Unendlichen betrachtet.
 
-Definiere die Relationen 
+Definiere die Relationen
 
 $
-< space.thin &:= {(f, g) in W times W | "wie unten definiert" } \
-= space.thin &:= {(f, g) in W times W | "wie unten definiert" } \
-> space.thin &:= {(f, g) in W times W | "wie unten definiert" }
+< space.thin &:= {(f, g) in W times W | exists x_0 in RR: forall x > x_0: f(x) > 0 } \
+= space.thin &:= {(f, g) in W times W | forall x in RR: f(x) = 0, "d.h." f "ist das Nullpolynom" } \
+> space.thin &:= {(f, g) in W times W | exists x_0 in RR: forall x > x_0: f(x) < 0 }
 $
-
-Zwei rationale Funktionen $f, g in W$ sind genau dann gleich, wenn $f(x) = g(x), space.thin forall x in RR$ gilt. 
-
-Für zwei rationale Funktionen $f, g in W backslash {0}$ gilt $f < g$, wenn 
-#box(width: 100%, inset: (left: 1cm, right: 1cm), [
-  1. $"Grad" f < "Grad" g and L_g > 0, forall x in RR^+$ 
-  2. $"Grad" f = "Grad" g and L_g / L_f > 1, exists space.sixth x_0 in RR: forall space.sixth x >= x_0$
-  3. $"Grad" f > "Grad" g and L_f < 0, forall x in RR^+$
-])
-
-Für zwei rationale Funktionen $f, g in W backslash {0}$ gilt $f > g$, wenn
-#box(width: 100%, inset: (left: 1cm, right: 1cm), [
-  1. $"Grad" f < "Grad" g and L_g < 0, forall x in RR^+$ 
-  2. $"Grad" f = "Grad" g and L_f / L_g > 1, exists space.sixth x_0 in RR: forall space.sixth x >= x_0$
-  3. $"Grad" f > "Grad" g and L_f > 0, forall x in RR^+$
-])
-
-Für das Nullpolynom $0$ als Spezialfall gilt für $f in W$
-#box(width: 100%, inset: (left: 1cm, right: 1cm), [
-  1. $exists x_0 in RR: forall x > x_0: f(x) > 0 ==> 0 < f$
-  2. $exists x_0 in RR: forall x > x_0: f(x) < 0 ==> 0 > f$
-  3. $f(x) = 0 ==> f = 0$
-])
+Wie sich in Aufgabe c) und d) zeigen wird, ist dies eine Anordnung des Körpers welche nicht archimedisch ist.
 
 = Teilaufgabe c
 
@@ -149,9 +120,13 @@ Damit die Relation eine Anordnung liefert, müssen die Anordnungsaxiome gelten.
 
 Für $g in W, f != 0$ gilt
 
-Die Anzahl der Nullstellen einer rationalen Funktion ist endlich, da die Anzahl der Nullstellen eines Polynoms ebenfalls endlich ist. D.h. sei $x_l$ die letze Nullstelle, dann muss für alle $x > x_l$ gelten: $f(x) > 0 or f(x) < 0$. Damit ist entweder die erste oder die zweite Bedingung erfüllt. 
+Die Anzahl der Nullstellen einer rationalen Funktion ist endlich, da die Anzahl der Nullstellen eines Polynoms ebenfalls endlich ist. D.h. sei $x_l$ die letze Nullstelle, dann muss gelten
+$
+forall x > x_l: f(x) > 0 space or space forall x > x_l: f(x) < 0
+$
+Somit wird entweder $f > 0$ oder $f < 0$ gelten.
 
-Für den Spezialfall, dass $f$ das Nullpolynom ist, ist der dritte Fall erfüllt.  
+Für den Spezialfall, dass $f$ das Nullpolynom ist, gilt $f = 0$.
 
 #bold[O2. Abgeschlossenheit zu $+$:] Nehme $f, g in W$, für die gilt $0 < f$ und $0 < g$.
 

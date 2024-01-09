@@ -1,7 +1,9 @@
-#import "../utils.typ": italic
+#import "../utils.typ": italic, page_header
 #set document(title: "Übung 9, Aufgabe 3", author: "Konrad Rösler", date: datetime.today())
 
 #set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 9, Aufgabe 3", "Konrad Rösler")
 
 = Teilaufgabe a
 
@@ -24,7 +26,7 @@ Jede Cauchy-Folge in $QQ$ ist auch eine Cauchy-Folge $RR$. Diese sind beschränk
 
 = Teilaufgabe b
 
-Wie in Teilaufgabe a) gilt, dass $(a_n)$ und $(b_n)$ Cauchy-Folgen in $QQ$ sind. 
+Wie in Teilaufgabe a gilt, dass $(a_n)$ und $(b_n)$ Cauchy-Folgen in $QQ$ sind. 
 
 Beide Folgen sind beschränkt. Definiere $K$ als das Maximum der Schranken von $(a_n)$ und $(b_n)$. Es gilt
 $
@@ -40,15 +42,16 @@ abs(a_n b_n - a_m b_m) &= abs(a_n b_n - a_n b_m + a_n b_m - a_m b_m) \
 &= epsilon 
 $
 
-#pagebreak()
-
 = Teilaufgabe d
 
-Wegen $a_n != 0$ existiert $(a^(-1)_n)$. 
+Wegen $a_n != 0$ existiert $(a^(-1)_n)$.
 $
 abs(1/a_n - 1/a_m) &= abs((a_m - a_n)/(a_n a_m)) \
 &< abs((a_m - a_n)/c^2) \
 ==> abs(a_m - a_n) < epsilon c^2
 $
-
-Somit ist $(a^(-1)_n)$ eine Cauchy-Folge.
+Betrachte $epsilon c^2 "als" epsilon'$. Für $epsilon' > 0$ gilt 
+$
+abs(a_m - a_n) < epsilon'
+$
+Dies entspricht der Definition einer Cauchy-Folge. Somit ist $(a^(-1)_n)$ eine Cauchy-Folge.

@@ -1,8 +1,10 @@
-#import "../utils.typ": bold
+#import "../utils.typ": bold, page_header
 
 #set document(title: "Übung 9, Aufgabe 5", author: "Konrad Rösler", date: datetime.today())
 
 #set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 9, Aufgabe 5", "Konrad Rösler")
 
 = Teilaufgabe a
 
@@ -26,34 +28,26 @@ sum_(n = 0)^infinity (1/2)^n = 1 / (1 - 1/2) = 2
 $
 Um das erste Geschenk auszupacken, also $n = 0$, benötigt Ferdi eine Zeit von einer Minute.
 
+Man erhält die Reihe mit der Rechnung:
+$
+1/(1-x) &= 2 \
+1 &= 2 - 2x \
+-1 &= -2x \
+1 &= 2x \
+x &= 1/2
+$
+
 = Teilaufgabe b
 
-Die Zeit zum Auspacken pro Päckchen steht in Proportion zu der Oberfläche des Päckchens, der Zusammenhang von Volumen und Fläche lautet
+Das Volumen ist gegeben durch
 $
-V = a^3, A = 6 a^2
+V_n = 1 - sum_(k = 1)^n (3n^2 + 3n + 1)/(n^3 dot (n+1)^3)
 $
-Es gilt für das Volumen 
+Damit ist die Seitenlänge gegeben durch 
 $
-V_n = (3 n^2 + 3 n + 1) / (n^3 dot (n + 1)^3)
+a_n = root(3, V_n) = root(3, 1 - sum_(k = 1)^n (3k^2 + 3k + 1)/(k^3 dot (k+1)^3))
 $
-Also gilt für die Seitenlänge des Würfels
+Die Höhe des Stapels ist gegeben durch
 $
-a_n^3 = (3 n^2 + 3 n + 1) / (n^3 dot (n + 1)^3) \
-a_n  =  root(3, 3 n^2 + 3 n + 1)/(n dot (n+1))
+H = sum_(n = 1)^infinity a_n = sum_(n = 1) sum_(k = 1)^n (3k^2 + 3k + 1)/(k^3 dot (k+1)^3))
 $
-Und für die Fläche gilt schließlich 
-$
-A_n = 6 a_n^2 = ((3 n^2 + 3 n + 1)^(2/3)) /(6 n^2 dot 6(n+1)^2)
-$
-Die Auspackzeit lässt sich durch folgende Reihe beschreiben.
-$
-T = sum_(n = 0)^infinity c A_n, space c in RR \
-= sum_(n = 0)^infinity c/6 dot 3 ((3 n^2 + 3 n + 1)^(2/3)) / (n^2 dot (n+1)^2)
-$
-Diese Reihe divergiert, da die harmonische Reihe ein Minorant dieser Reihe ist. Somit wird Heine auch noch zu Neujahr auspacken.
-
-Die Höhe des Stapels von Geschenken lässt sich ausdrücken mit 
-$
-sum_(n = 0)^infinity root(3, 3 n^2 + 3 n + 1)/(n dot (n+1))
-$ 
-Auch diese Reihe divergiert, da die harmonische Reihe ein Minoratn dieser Reihe ist. Somit ist Heine nicht in der Lage, die Boxen zu stapeln.
