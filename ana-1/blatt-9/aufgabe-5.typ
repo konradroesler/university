@@ -49,5 +49,5 @@ a_n = root(3, V_n) = root(3, 1 - sum_(k = 1)^n (3k^2 + 3k + 1)/(k^3 dot (k+1)^3)
 $
 Die Höhe des Stapels ist gegeben durch
 $
-H = sum_(n = 1)^infinity a_n = sum_(n = 1) sum_(k = 1)^n (3k^2 + 3k + 1)/(k^3 dot (k+1)^3))
+H = sum_(n = 1)^infinity a_n = sum_(n = 1)^infinity sum_(k = 1)^n (3k^2 + 3k + 1)/(k^3 dot (k+1)^3)) 
 $
