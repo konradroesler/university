@@ -1,0 +1,86 @@
+#import "../utils.typ": bold, italic, page_header
+
+#set document(title: "Übung 10, Aufgabe 2", author: "Konrad Rösler", date: datetime.today())
+
+#set text(size: 12pt, font: "CMU Serif")
+
+#page_header("Übung 10, Aufgabe 2", "Konrad Rösler")
+
+= Aufgabe a
+
+$
+A_1 = { z in CC^* | "Re"(2/z) <= 2 }
+$
+Es soll gelten
+$
+"Re"(1/z) = "Re"(1/(a + b i)) = a/(a^2 + b^2) <= 2
+$
+Es folgt 
+$
+a/(a^2 + b^2) &<= 2 \
+2a^2 + 2b^2 &>= a \
+b &>= sqrt((a-2a^2)/2)
+$
+Diese Funktion ist definiert für $a in RR$, wenn gilt 
+$
+a/2 - a^2 &> 0 \
+a(1/2 - a) &> 0 \
+==> a_1 = 0, space a_2 = 1/2
+$
+Wähle also $z = a + b i in CC$, sodass 
+$
+b >= sqrt((a-2a^2)/2) space "und" space 0 <= a <= a/2
+$
+Dann ergibt sich folgendes Bild:
+
+#align(center, italic[Abbildung des Koordinatensystems])
+
+= Aufgabe b
+
+$
+A_2 = { z in CC | abs(z - 1) = "Re"(z) }
+$
+Wähle ein $z = a + b i in CC$. Es soll gelten:
+$
+abs(z - 1) = abs(a - 1 + b i) = "Re"(z) = a
+$
+Daraus folgt
+$
+abs(a - 1 + b i) &= a \
+sqrt((a-1+b i)(a-1-b i)) &= a \
+sqrt((a-1)^2 + b^2) &= a \
+a^2 - 2a + 1 +b^2 &= a^2 \
+-2a + 1 + b^2 &= 0 \
+==> b = sqrt(2a -1)
+$
+Wähle also $z in CC$ mit $a > 1/2$ und es ergibt sich folgende Funktion:
+
+#align(center, italic[Abbildung der Funktion])
+
+= Aufgabe c
+
+$
+A_3 = { z in CC | z overline(z) + z - 3 overline(z) + 1 = 0 }
+$
+Wähle ein $z = a + b i in CC$. Dann gilt 
+$
+z overline(z) + z - 3 overline(z) + 1 &= a^2 + b^2 + a + b i - 3 a + 3 b i + 1 \
+&= a^2 - 2 a + 1 + b^2 + 4 b i \
+&= (a  - 1)^2 + b(b + 4 i) = 0 \
+$
+$
+==> space b = 0 \
+$
+$
+(a - 1)^2 = a^2 - 2 a + 1 = 0
+$
+Es folgt
+$
+a_(1"/"2) = 1 plus.minus sqrt(1 - 1) = 1
+$
+Somit gilt 
+$
+A_3 = {1}
+$
+
+
