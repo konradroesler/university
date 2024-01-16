@@ -31,9 +31,13 @@ Wähle also $z = a + b i in CC$, sodass
 $
 b >= sqrt((a-2a^2)/2) space "und" space 0 <= a <= a/2
 $
+
+#pagebreak()
 Dann ergibt sich folgendes Bild:
 
-#align(center, italic[Abbildung des Koordinatensystems])
+#figure(
+  image("aufgabe_2_a.png", height: 8cm)
+)
 
 = Aufgabe b
 
@@ -53,9 +57,12 @@ a^2 - 2a + 1 +b^2 &= a^2 \
 -2a + 1 + b^2 &= 0 \
 ==> b = sqrt(2a -1)
 $
+#pagebreak()
 Wähle also $z in CC$ mit $a > 1/2$ und es ergibt sich folgende Funktion:
 
-#align(center, italic[Abbildung der Funktion])
+#figure(
+  image("aufgabe_2_b.png", width: 80%)
+)
 
 = Aufgabe c
 
@@ -83,4 +90,11 @@ $
 A_3 = {1}
 $
 
+#pagebreak()
+
+So entsteht folgendes Bild:
+
+#figure(
+  image("aufgabe_2_c.png", height: 6cm)
+)
 
