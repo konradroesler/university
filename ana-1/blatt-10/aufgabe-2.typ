@@ -19,21 +19,19 @@ Es folgt
 $
 a/(a^2 + b^2) &<= 2 \
 2a^2 + 2b^2 &>= a \
-b &>= sqrt((a-2a^2)/2)
+a^2 - 1/2 a + b^2 &>= 0
 $
-Diese Funktion ist definiert für $a in RR$, wenn gilt 
+Betrachte die Kreisgleichung für einen Kreis mit Radius $1/4$ und Mittelpunkt $1/4 + 0 i$.
 $
-a/2 - a^2 &> 0 \
-a(1/2 - a) &> 0 \
-==> a_1 = 0, space a_2 = 1/2
+abs(z - 1/4) = 1/4 \
+abs(a + b i - 1/4) = 1/4 \
+abs(a - 1/4 + b i) = 1/4 \
+sqrt((a - 1/4)^2 + b^2) = 1/4 \
+sqrt(a^2 - 1/4 a + 1/16 + b^2) = 1\4 \
+a^2 - 1/2 a + 1/16 + b^2 = 1/16 \
+a^2 - 1/2 a + b^2 = 0
 $
-Wähle also $z = a + b i in CC$, sodass 
-$
-b >= sqrt((a-2a^2)/2) space "und" space 0 <= a <= a/2
-$
-
-#pagebreak()
-Dann ergibt sich folgendes Bild:
+Dies entspricht dem obigen Term. Mit der Relation $>=$ ergbit sich folgendes Bild:
 
 #figure(
   image("aufgabe_2_a.png", height: 8cm)
@@ -55,7 +53,7 @@ sqrt((a-1+b i)(a-1-b i)) &= a \
 sqrt((a-1)^2 + b^2) &= a \
 a^2 - 2a + 1 +b^2 &= a^2 \
 -2a + 1 + b^2 &= 0 \
-==> b = sqrt(2a -1)
+==> b = plus.minus sqrt(2a -1)
 $
 #pagebreak()
 Wähle also $z in CC$ mit $a > 1/2$ und es ergibt sich folgende Funktion:
@@ -97,4 +95,5 @@ So entsteht folgendes Bild:
 #figure(
   image("aufgabe_2_c.png", height: 6cm)
 )
+
 

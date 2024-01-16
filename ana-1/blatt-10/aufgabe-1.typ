@@ -23,7 +23,6 @@ Es gilt dann $abs(z) = sqrt(1/4 + 3/4) = 1$ und somit
 $
 -1/2 + sqrt(3)/2 i = e^(i phi_0) = cos(phi_0) + i sin(phi_0)
 $
-#align(center, [#italic[Hier fehlt der Rechenweg]])
 Es ergibt sich 
 $
 phi_= = 3/2 pi space -> space 270 degree 
@@ -40,8 +39,6 @@ $
 #pagebreak()
 
 = Aufgabe b
-
-#align(center, [#italic[Darf man hier Potengesetze anwenden]])
 
 $
 z := (1 + i)^(2 n) + (1 - i)^(2 n)
