@@ -69,4 +69,6 @@
   #v(1cm)
 ]
 
-
+#let arcosh = $"arcosh"$
+#let arcoth = $"arcoth"$
+#let artanh = $"artanh"$
