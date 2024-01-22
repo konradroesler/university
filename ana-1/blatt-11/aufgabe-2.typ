@@ -43,47 +43,21 @@ und $n^k$ divergiert für positive $k$.
 = Teilaufgabe b
 
 $
-lim_(z -> 0) z^k dot sin(1/z)
-$
-Sei $z_n = 1/n$. Dann gilt 
-$
-lim_(n -> oo) n^(-k) dot sin(1/(1/n)) = lim_(n -> oo) n^(-k) dot sin(n)
-$
-Betrachte die Folge mit $sin(n) = 1$ und $sin(n) = -1$. Der tatsächliche Wert wird zwischen $1$ und $-1$ alternieren, beide jedoch immer wieder annehmen. 
-
-=== Fall 1: k > 0
-
-Dann gilt 
-$
-lim_(n -> oo) n^(-k) dot 1 -> 0
-$
-und 
-$
-lim_(n -> oo) n^(-k) dot (-1) -> 0
+lim_(z -> 0) z^k sin(1/z)
 $
 
-=== Fall 2: k = 0
-
-Dann gilt 
+Damit die Folge konvergiert, muss auch jede Teilfolge konvergieren. Sei $z_n = i/n$, dann suchen wir den Grenzwert für 
 $
-lim_(n -> oo) n^(-k) dot 1 -> 1
+lim_(n -> oo) (i/n)^k sin(n/i)
 $
-und 
+Es gilt weiterhin
 $
-lim_(n -> oo) n^(-k) dot (-1) -> -1
+lim_(n -> oo) (i/n)^k sin(n/i) &= lim_(n -> oo) (i/n)^k sin(-i n) \
+&= lim_(n -> oo) (-i)(i/n)^k sinh(n) \
+&= lim_(n -> oo) (-i)^(k+1) dot (1/n)^k dot sinh(n) \
 $
-Somit alterniert die Folge zwischen $1$ und $-1$ und divergiert somit.
-
-=== Fall 3: k < 0
-
-Dann gilt 
+Da $sinh(n)$ eine Exponentialfunktion ist und gegen $+oo$ divergiert und schneller wächst gilt
 $
-lim_(n -> oo) n^(-k) dot 1 -> +oo
+lim_(n -> oo) (-i)^(k+1) dot (1/n)^k dot sinh(n) = oo
 $
-und 
-$
-lim_(n -> oo) n^(-k) dot (-1) -> -oo
-$
-Die Folge divergiert also nach $plus.minus oo$.
-
-#align(center, italic[hier ist mit Sicherheit noch etwas zu tun])
+Die Exponentialfunktion wächst schneller als jede Potenz $1/n^k$ gegen $0$ konvergiert. Somit existiert kein Grenzwert.

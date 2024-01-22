@@ -35,6 +35,8 @@ $
 &checkmark
 $
 
+#pagebreak()
+
 = Aufgabe b
 
 zu zeigen: 
@@ -54,6 +56,8 @@ x &= tanh(1/2 log((1+x)/(1-x))) \
 &= ((1+x)/(1-x) -(1-x)/(1-x))/((1+x)/(1-x) +(1-x)/(1-x)) \
 &= (2x/(1-x))/(2/(1-x)) = x
 $
+
+#pagebreak()
 
 = Aufgabe c
 
