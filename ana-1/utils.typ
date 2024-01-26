@@ -72,3 +72,4 @@
 #let arcosh = $"arcosh"$
 #let arcoth = $"arcoth"$
 #let artanh = $"artanh"$
+#let arccot = $"arccot"$
