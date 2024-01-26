@@ -6,13 +6,15 @@
 
 #set list(marker: [--])
 #let where(content) = [#sym.space.nobreak #box(width: 1fr, repeat([ ])) #sym.space.nobreak #text(fill: rgb(98, 123, 163))[(#content)]]
+#let section(content) = align(center, text(weight: "bold")[#content])
 
 #page_header("Tutorium Analysis I", "Konrad Rösler")
 
-#align(right, "Woche 1")
+#section("Woche 1")
 #align(center, text(size: 20pt)[$XX$])
 
-#align(right, "Woche 2")
+#section("Woche 2")
+
 - Menge der Natürlichen Zahlen $NN$
 - Addition, Multiplikation auf $NN$
 - Menge der ganzen Zahlen $ZZ$
@@ -48,7 +50,7 @@
 - Potenzen $x^k$ mit Basis $x in K$ und Exponent $k in ZZ$
 - Beispiele für Körper, $QQ, RR, FF_2$
 
-#align(right, "Woche 3")
+#section("Woche 3")
 
 - Binomialkoeffizient mit rellen oberen Eintrag #where[Übungsblatt 1/2]
 - Potenzgesetze mit ganzzahligen Exponenten #where[3.14]
@@ -69,7 +71,7 @@
 - Grenzwerte konvergente Folgen sind eindeutig #where[5.7]
 - Rechenregeln für konvergente Folgen ($+$, $dot$, Linearkombinationen, $\/$, $<, >, =$) #where[5.8-5.12]
 
-#align(right, "Woche 4")
+#section("Woche 4")
 
 - rekursive Folgen #where[2.Übungsblatt]
 - unendliche Reihe (Glieder, Partialsummen) in archimedisch angeordneten Körpern #where[6.1]
@@ -83,7 +85,7 @@
 - Cauchy-Folge in einem archimedisch angeordneten Körper #where[7.1]
 - Partialbruchzerlegung #where[Präsenzübung 4, 2 d)]
 
-#align(right, "Woche 5")
+#section("Woche 5")
 
 - Cauchyfolgenkriterium #where[3.Übungsblatt, 2 a)]
 - konvergente Folgen sind Cauchy-Folgen #where[7.2]
@@ -104,7 +106,7 @@
 - beschränkte relle Folgen mit genau einem Häufungspunkt sind konvergent (gegen den Häufungspunkt) #where[Präsenzübung 5, 3]
 - jede reelle Folge besitzt eine monotone Teilfolge #where[Präsenzübung 5, 4]
 
-#align(right, "Woche 6")
+#section("Woche 6")
 
 - $lim_(n -> oo) root(n, n) = 1$ #where[4.Übungsblatt, 1 d)]
 - Cauchyfolgenkriterium #where[4.Übungsblatt, 2 a)]
@@ -115,7 +117,7 @@
 - leere Abbildungen #where[Z3.9]
 - Dirichletsches Schubfachprinzip #where[Z3.10]
 
-#align(center, "Woche 7")
+#section("Woche 7")
 
 - Satz von Cantor-Bernstein-Schröder #where[5.Übungsblatt, 4]
 - Cauchy-Kriterium für Reihen #where[9.1]
@@ -136,7 +138,7 @@
 - Umordnungssatz für Reihen #where[9.15]
 - Riemannscher Umordnungssatz #where[9.16]
 
-#align(right, "Woche 8")
+#section("Woche 8")
 
 - Exponentialreihe ($exp(x)$) #where[10.1]
 - Konvergenz der Exponentialreihe #where[10.2]
@@ -167,7 +169,7 @@
 - Konstruktion mit reellen Funktionen (Komposition, Linearkombination, $dot$, $div$) #where[12.3, 12.4, 12.5]
 - rechtsseitiger/linksseitiger Grenzwert einer Funktion einer Stelle/im Unendlichen #where[12.6]
 
-#align(right, "Woche 9")
+#section("Woche 9")
 
 - Stetigkeit einer reellen Funktion (bei einer Stelle/auf einer Teilmenge des Definitionsbereichs) #where[13.1]
 - $exp$ ist stetig #where[13.3]
@@ -184,7 +186,7 @@
 - Unstetigkeit der Dirichlet Funktion (bei jeder Stelle) #where[13.20]
 - hinreichendes Kriterium für Existenz von Nullstellen reeller Polynomfunktionen #where[Präsenzübung 8, 3]
 
-#align(right, "Woche 10")
+#section("Woche 10")
 
 - Zusammenhang zwischen Stetigkeit, Injektivität und Monotonie #where[7.Übungsblatt, 3]
 - (streng) monotone Fuktionen #where[14.1]
@@ -215,7 +217,7 @@
 - Ideale sind Unterringe #where[Präsenzübung 10, 1]
 - Bsp einer Folge mit überabzählbar (genau $abs(RR)$-viele) Häufungspunkten #where[Präsenzübung 10, 2]
 
-#align(right, "Woche 11")
+#section("Woche 11")
 
 - Produkt endlich vieler abzählbarer Mengen ist wieder abzählbar #where[9.Aufgabenblatt, 1 a)]
 - Vereinigung endlich vieler abzählbarer Mengen ist wieder abzählbar #where[9.Aufgabenblatt, 1 b)]
@@ -246,20 +248,36 @@
 - tangens Hyperbolicus / cotanges Hyperbolicus #where[15.41]
 - secans, cosecans, secans Hyperbolicus, cosecans Hyperbolicus #where[15.42]
 - (Hauptzweige von) Arkussinus / Arkuscosinus / Arkustagens / Arcuskotangens #where[15.44]
-- Polardarstellung einer komplexen Zahl $r e^(i phi)$, Argument) #where[15.47]
+- Polardarstellung einer komplexen Zahl $(r e^(i phi)$, Argument) #where[15.47]
 - geometrische Interpretation der Multiplikation in $CC$ #where[15.48]
 - explizite Angabe der $n$-ten Einheitswurzel #where[15.49]
 
+#section("Woche 12")
 
-#align(right, "26.01.2024")
+- obere Halebene $HH$ #where[10.Aufgabenblatt, 4]
+- Inversion an der Einheitskreislinie #where[10.Aufgabenblatt, 5 b]
+- Differenzierbarkeit einer reellwertigen Funktion (in einem Punkt/in einer Menge) #where[16.1]
+- Ableitung an einem Punkt als $f'(x_0)$ #where[16.1]
+- Ableitung wichtiger Funktionen #where[16.3, 16.8, 16.10, 16.12] 
+- $abs$ ist nicht dbar in $0$ #where[16.3]
+- Differenzierbarkeit einer Funktion an einem Punkt von links/rechts ($f_(-)'(x), f_(+)'(x)$) #where[16.4]
+- Charakterisierung der Differenzierbarkeit als affin-lineare Approximierbarkeit #where[16.5]
+- dbar in einem Punkt $==>$ stetig in dem Punkt (-> dbare Funktionen sind stetig) #where[16.6]
+- Rechenregeln mit Ableitungen (Linearkombination, Produkt, Quotient, Komposition ("Kettenregel"), Umkehrfunktion) #where[16.7, 16.9, 16.11]
+- Differenzierbarkeit komplexwertiger Funktionen in einem Punkt #where[16.10]
+- alternative Grenzwertdarsetllung von $exp(x)$ #where[16.13]
+- höhere Ableitungen und (mehrfache) stetige Differenzierbarkeit ($f^((k)) (x_0)$) #where[16.14]
+- weitere wichtige Werte trigonometrische Funktionen #where[Präsenzübung 12, 2]
 
-- alternative Ausdrücke für Areafunktionen (Aufgabenblatt 11, Aufgabe 3)
-- 17.1 (striktes) lokales Extremum (Maximum, Minimum)
-- 17.2 notewendige Bedingung für lokales Extremum
-- 17.4 Satz von Rolle
-- 17.5 Mittelwertsatz der Differentialrechnung 
-- 17.6 hinreichende Bedinung für Konstantheit einer Funktion
-- 17.7 Lösungen einfacher linearer gewöhnlicher Differentialgleichungen 
-- 17.9 Regeln von de L'Hospital
-- 17.11 Zusammenhang zwischen Monotonie und Vorzeichen der Ableitung 
-- 17.12 hinreichende Bedinung für lokales Extremum
+#section("Woche 13")
+
+- alternative Ausdrücke für Areafunktionen #where[Aufgabenblatt 11, Aufgabe 3]
+- (striktes) lokales Extremum (Maximum, Minimum) #where[17.1]
+- notewendige Bedingung für lokales Extremum #where[17.2]
+- Satz von Rolle #where[17.4]
+- Mittelwertsatz der Differentialrechnung #where[17.5]
+- hinreichende Bedinung für Konstantheit einer Funktion #where[17.6]
+- Lösungen einfacher linearer gewöhnlicher Differentialgleichungen #where[17.7]
+- Regeln von de L'Hospital #where[17.9]
+- Zusammenhang zwischen Monotonie und Vorzeichen der Ableitung #where[17.11]
+- hinreichende Bedinung für lokales Extremum #where[17.12]
