@@ -73,8 +73,8 @@ x_k = root(n, a)^k wide wide xi_k = x_k
 $
 Die Riemann-Summe ist 
 $
-sum_(k = 1)^n (x_k - x_(k -1)) xi_k &= sum_(k = 1)^n (a^(k/n) - a^((k-1)/n)) ln (a^(k/n)) \
-&= (ln a)/n sum_(k = 1)^n (a^(k/n) - a^((k-1)/n)) dot k \
+lim_(n -> oo) sum_(k = 1)^n (x_k - x_(k -1)) xi_k &= lim_(n -> oo) sum_(k = 1)^n (a^(k/n) - a^((k-1)/n)) ln (a^(k/n)) \
+&= lim_(n -> oo) (ln a)/n sum_(k = 1)^n (a^(k/n) - a^((k-1)/n)) dot k \
 $
 Betrachte die ersten Glieder der Summe 
 $
@@ -84,11 +84,11 @@ sum_(k =1 )^n (a^(k/n) - a^((k-1)/n)) dot k = \
 $
 Daraus folgt eine alternative Summenschreibweise.
 $
-= (ln a)/n sum_(k = 1)^n -(a^((k-1)/n)) + a n &= (ln a)/n (sum_(k = 1)^n - (a^(1/n))^(k-1) + a n) \
-&=^"Indexverschiebung" (ln a)/n (sum_(k = 0)^(n-1) - (a^(1/n))^k + a n) \
-&= -(ln a)/n (sum_(k = 0)^(n-1) (a^(1/n))^k - a n) \
-&= -(ln a)/n ((1-a)/(1-a^(1/n)) - a n) \
-&= ln (a) a + ln a (1- a)((-1/n)/(1-a^(1/n))) \
+= lim_(n -> oo) (ln a)/n sum_(k = 1)^n -(a^((k-1)/n)) + a n &= (ln a)/n (sum_(k = 1)^n - (a^(1/n))^(k-1) + a n) \
+&=^"Indexverschiebung" lim_(n -> oo) (ln a)/n (sum_(k = 0)^(n-1) - (a^(1/n))^k + a n) \
+&= lim_(n -> oo) -(ln a)/n (sum_(k = 0)^(n-1) (a^(1/n))^k - a n) \
+&= lim_(n -> oo) -(ln a)/n ((1-a)/(1-a^(1/n)) - a n) \
+&= lim_(n -> oo) ln (a) a + ln a (1- a)((-1/n)/(1-a^(1/n))) \
 $
 L'Hospital
 $
