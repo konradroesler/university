@@ -307,3 +307,16 @@
 - Definition von $integral_a^b d x f(x) "und" integral_b^a$ für $f in R([a, b], RR)$ und Verschärfung von 18.21 #where[18.22, 18.23]
 - Bsp. Riemann-Integrierbarkeit der "modifizierten Dirichlet-Funktion" #where[Präsenzübung 14, 2]
 - Definitheit der Integralnorm $f arrow.bar integral_a^b d x f(x)$ auf $C([a, b], RR)$ #where[Präsenzübung 14, 3]
+
+#section[Woche 15]
+
+- Komposition Riemann-Integrierbarer Funktionen nicht unbedingt Riemann-integrierbar #where[Aufgabenblatt 13, Aufgabe 3]
+- Existenz (mit expliziter Angabe) einer Stammfuntion für eine auf einem Intervall definierte stetige Funktion (unbestimmtes Integral) #where[19.1]
+- Stammfunktion einer (auf einem Intervall definierten) Funktion #where[19.2]
+- Stammfunktionen unterscheiden sich um eine Konstante #where[19.3]
+- Fundamentalsatz der Differential- und Integralrechnung #where[19.4]
+- kleine Integraltafel #where[19.5, 19.7, 19.10] 
+- Substitutionsregel #where[19.6]
+- Partialbruchzerlegung #where[19.8]]
+- partielle Integration #where[19.9]
+- Stammfunktionen ungerader Funktionen sind gerade, gerade Funktionen haben eine ungerade Stammfunktion, Integrale (un-)gerader Funktionen #where[Präsenzblatt 15, Aufgabe 2]
