@@ -6112,8 +6112,6 @@ f^((n+1))(x) &= (n^2-n)e^x + 2 n e^x + 2n x e^x + 2x e^x + x^2 e^x \
 &= ((n+1)^2 - (n+1))e^x + 2(n+1)x e^x + x^2 e^x
 $
 Daraus folgt die 2024-te Ableitung:
-$
+r$
 f^((2024))(x) = 4094552 + 4048x e^x + x^2 e^x
 $
-
-
