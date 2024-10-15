@@ -97,3 +97,6 @@
       $limits(content)^->$
     ]
 }
+
+#let startproof = text(style: "italic")[Beweis:]
+#let symdif = $op(#scale(80%, $triangle.t$))$
