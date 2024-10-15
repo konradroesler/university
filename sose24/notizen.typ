@@ -114,3 +114,136 @@ Stell dir eine sich entwickelnde Ellipsenbahn vor.
 #text(weight: "bold")[Geschwindigkeitsvektor, Tangentialbeschleunigung, Normalbeschleunigung]
 
 Ersteres erhalten wir durch Berechung der Ableitung des Ortsvektors und dessen Betrag $abs(dot(ar(x)))$. Zweiteres durch gleichen Prozedere mit der zweiten Ableitung. Letzteres 
+
+== Diskussion der traegen und schweren Masse
+
+Die traege Masse ist die Groesse, die einer Bewegungsaenderung entgegen wirkt. Die schwere Masse hingegen ist jene, die durch die Gravitation erzeugt wird. Die schwere Masse einer Eisenkugel fester Dimension ist also auf der Erde verschieden von der schweren Masse derselben Eisenkugel auf dem Mond. Die traege Masse sollte dann auch verschieden sein.
+
+"Schwere und traege Masse sind erfahrungsgemaess gleich."
+
+Eine Kugel mit Masse 1kg hat sowohl auf dem Mond als auch auf der Erde die Masse 1kg.
+
+=== Zerlegung einer Bahnkurve, Bogenlaenge
+
+Man stelle sich eine dreidimensionale Bahn vor. Ziel ist es, einen Ausdruck fuer $d s$ zu erhalten. Dazu betrachte zwei feste Punkte im Raum die auf der Bahn liegen. Offensichtlich ergibt sich der Ausdruck durch
+$
+(d s)/(d t) = sqrt(sum_(i = 1)^3 (d x_i)^2) \
+==> d s = abs(ar(v)) d t
+$
+Integration liefert die Bogenlaenge
+$
+s_2 - s_1 = integral_(t_1)^(t_2) d s 
+$
+So laesst sich eine Beziehung zwischen Zeit und Weg aufstellen, die sich zumindest lokal auch umkehren laesst.
+
+=== Definition des Normalenvektors
+
+Betrachte die Definition des Normalenvektors
+$
+e_N = d/(d s) e_T dot cal(N)
+$
+Mit dem Normierungsfaktor $cal(N)$. Die Richtung ist also gegeben durch $d/(d s) e_T$. Wieso definiert man $e_N$ nicht durch $d/(d t) e_T$? 
+
+Eine Moegliche erklaerung ist: Bei der Definition des Tangentenvektors hatte die Defintion mit $d/(d s) ar(x)$ den Vorteil, dass der resultierende Vektor auf 1 normiert ist. Fuer die Definition des Normalenvektors ist die Definition mit $d/(d s)$ aus notationstechnischen Gruenden sinnvoller. Der Vorteil der Normierung faellt hier jedoch weg.
+
+=== Schmiegekreis
+
+Stell dir ein Bild einer Kurve und den richtigen Tangential- und Normalenvektor vor. Der Normalenvektor zeigt in Richtung der Kruemmung, in Richtung der konvexen Seite. Die folgende Beziehung laesst sich so sehr leicht sehen
+$
+abs(e_N) = 1/R
+$
+Wobei $R$ der Radius des an dieser Stelle der Kurve erzeugten Schmiegekreises ist.
+
+Man vergegenwaertige sich die Relation
+$
+d s = R d phi
+$
+Und das dies insbesondere im Spezialfall $d phi = 2 pi$ zum Umfang des Schmiegekreises fuehrt. $d phi$ ist jedoch eine infinitesimale Groesse.
+
+--
+
+Die Newtonsche Grundgleichung ist gegenueber Koordinatentransformationen nicht forminvariant. Das bedeuted umgangssprachlich, sie sehen nach einer Koordinatentransformation nicht aus wie vorher.
+
+Das auch Zylinderkoordinaten Basisvektoren besitzen, die eine Orthonormalbasis bilden ist aus der Perspektive sinnvoll, dass die Newtonsche Grundgleichung eine Aussage ueber die Kraefte in die 3 Richtungen des Koordinatensystems trifft.
+
+Trick um sich die kinetische Energie fuer beliebige Koordinaten herzuleiten. Es gilt 
+$
+T = m/2 v^2 quad "space" quad v = (d s)/(d t)
+$
+Es reicht also sich einen Ausdruck fuer das Wegelement $d s$ zu ueberlegen. Stelle dir dafuer eine Bahn im Raum und ihre dazugehoerigen Komponenten bei einer infinitesimalen Bewegung vor.
+
+=== Rotation eines Vektorfelds
+
+Die Rotation eines Vektorfelds ist definiert durch
+$
+"rot" ar(V) = ar(nabla) times ar(V)
+$
+Beispielsweise fuer konservative Kraefte gilt $"rot" ar(K) = ar(nabla) times ar(K) = (ar(nabla) times ar(nabla) ar(V) = 0$. Was ist die geometrische Bedeutung hinter dieser Identitaet?
+
+Konservative Kraefte veranschaulicht man sich gedanklich ueber den Vergleich einer Seilbahn mit dem Wanderweg zur Spitze des Berges. Die verrichtete Arbeit ist unabhaengig von der Route die selbe.
+
+=== Wegintegrale
+
+Ein allgemeines Wegintegral wird wie folgt berechnet
+$
+integral_C ar(K) dot d ar(x)
+$
+wobei $C$ der Pfad ist.
+
+Was ist die geometrische Bedeutung hinter dem Ergebnis des Wegintegrals? Ein Teilchen durchlaeuft den Pfad $C$ in einem Kraftfeld $ar(K)$. Nach allgemeinem Verstaendnis verrichtet das Teilchen dabei Arbeit. Nach meinem Verstaendnis sollte die Laenge des Pfades auch mit der Formel
+$
+integral_C d ar(x)
+$
+Zu berechnen sein.
+
+Weiterhin kennen wir die allgemein bekannte Formel fuer die in einem System verrichte Arbeit: 
+$
+"Arbeit" = "Kraft" dot "Weg"
+$
+Fuer konservative Kraefte und einem geschlossenen (also periodischen) Pfad $C$ und einer ganzzahligen Vollendung dieses Pfades muesste dann $integral_C ar(K) d ar(x) = 0$ gelten.
+
+--
+
+Hier die hundertste Wiederholung der Lagrange-Funktion
+$
+L = T - V
+$
+und die Lagrange Bewegungsgleichung
+$
+d/(d t) ((diff L)/(diff dot(q)_k)) - (diff L)/(diff q_k) = 0
+$
+Irgendwie schwirrt mir der Begriff Euler-Gleichungen im Kopf herum. Ich kann in diesem Kontext dazu aber nichts finden.
+
+Ich fand heraus, dass diese in meinem Kopf herumschwirrende Gleichung wohl nichts mit (den existierenden) Euler-Gleichungen zu tun hat, sondern im Kontext #text(style: "italic")[geschwindigkeitsabhaengiger Potentiale] vorkommen. Die Lagrangen Bewegungsgleichungen kann man naehmlich auch fuer diese Potentiale aufstellen. Die Details sind mir jedoch etwas wirr.
+
+Aus einem Potential ableitbare Kraefte sind (genau?) dann konservativ, wenn das Potential NICHT von der Geschwindigkeit $dot(q)$ abhaengt.
+
+==== P8
+
+Hier ist sehr explizit nach dem Betrag der Geschwindigkeit, sowie der Tangential- und Normalbeschleunigung zu einem Zeitpunkt $t$ gefragt. Hier ist also nur die Frage, ob man die Formeln fuer diese Groessen kennt.
+
+==== Golfen am Nordpol
+
+Eine Anwendungsaufgabe: Wir befinden uns auf einer perfekt ebenen Flaeche am Nordpol und versuchen einen Golfball direkt in ein Loch zu spielen, welches sich auf dem Nordpol befindet. Die Corioliskraft greift an und der Golfball wird an dem Loch vorbeirollen (ungefaehr in einer Parabelbahn).
+
+Die Newtonsche Grundgleichung fuer rotierende Bezugssysteme ist hier das richtige Werkzeug. Im Grunde brauchen wir Anfangsbedingung, ein Verstaendnis davon ungebrauchte Terme wegzustreichen und das noetige Geschick das Differentialgleichungssystem zu loesen.
+
+==== Orbitalaufzug
+
+Der Schluessel ist hier wie in der Aufgabe gefordert ein Kraeftegleichgewicht aufzustellen. Sprich einen Ausdruck fuer beide Kraefte aufstellen, hier die Gravitationskraft und die Zentrifugalkraft. 
+
+Betrachtet man das ganze Seil, so heben sich diese beiden Kraefte gegenseitig auf. Damit ergibt die Rechnung Sinn, wir integrieren vom Anfang des Seils $r_E$ bis zum Ende (unbekannt $r_S$) ueber die wirkenden Kraefte $ d F_"tot"$ und fordern die Gleichheit mit 0, also ein Kraeftegleichgewicht.
+
+==== Bewegungsgleichungen in allgemeinen Koordinaten
+
+Du hast die Koordinatentransformationen gegeben, du hast die Formel 
+$
+Q_k = d/(d t) ( (diff T)/(diff dot(q)_k)) - (diff T)/(diff q_k)
+$
+sowie 
+$
+Q_k = sum_(j = 1)^3 (diff f_j)/(diff q_n) K_j
+$
+Berechne die $Q_k$ und dann die die rechte Seite. Um die $Q_k$ zu berechnen hilft es im Allgemeinen, die Basisvektoren des Koordinatensystems zu kennen (hoffentlich Polar-, Zylinder- oder Kugelkoordinaten).
+
+
