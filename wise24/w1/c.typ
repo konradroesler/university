@@ -23,6 +23,8 @@ zu zeigen: $(cal(R), symdif, sect)$ ist ein Unterring von $(cal(P)(Omega), symdi
 
 #startproof
 
+Mengenringe sind nicht leer.
+
 $(cal(R), symdif)$ ist eine kommutative abelsche Gruppe.
 
 Kommutativität, Assoziativiät, das neutrale und inverse Element folgen aus 42.3.
