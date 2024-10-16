@@ -1,4 +1,4 @@
-#import "utils/utils.typ": *
+#import "../utils/utils.typ": *
 
 Eine Mengenalgebra $cal(A)$ über eine Grundmenge $Omega$ ist ein Mengenring, also eine Teilmenge der Potenzmgenge von $Omega$, die die Grundmenge $Omega$ enthält.
 
