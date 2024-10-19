@@ -1,5 +1,5 @@
-#import "../../utils/utils.typ": *
-#import "../../utils/template.typ": uni-assignment-template
+#import "../../../utils/utils.typ": *
+#import "../../../utils/template.typ": uni-assignment-template
 #show: doc => uni-assignment-template(
   title: [Teilaufgabe],
   author: [Konrad Rösler],
@@ -26,9 +26,13 @@ $
 (f oplus g)(x) = f(x) + g(x) = 0 + 0 or 0 + 1 or 1 + 0 or 1 + 1 = 0 or 1
 $
 
-#bold[Assioziativität:] Sei $f, g, h in R$
+#bold[Assoziativität:] Sei $f, g, h in R$
 $
-((f oplus g) oplus h)(x) = (f oplus g)(x) + h(x) = (f(x) + g(x)) + h(x) = f(x) + (g(x) + h(x)) = f(x) + (g oplus h)(x) = (f oplus (g oplus h))(x)
+((f oplus g) oplus h)(x) &= (f oplus g)(x) + h(x) \ 
+&= (f(x) + g(x)) + h(x) \
+&= f(x) + (g(x) + h(x)) \
+&= f(x) + (g oplus h)(x) \ 
+&= (f oplus (g oplus h))(x)
 $
 
 #bold[Neutrales Element:] Für $e(x) = 0$ gilt für alle $f in R$
@@ -52,7 +56,7 @@ $(R, otimes)$ ist ein abelscher Monoid.
 
 #bold[Abgeschlossenheit:] Folgt aus der Abgeschlossenheit der Multiplikation auf $FF_2$, analog zur Addition.
 
-#bold[Assioziativität:] Folgt aus der Assoziativität der Multiplikation auf $FF_2$, analog zur Addition.
+#bold[Assoziativität:] Folgt aus der Assoziativität der Multiplikation auf $FF_2$, analog zur Addition.
 
 #bold[Neutrales Element:] Sei $e(x) = 1$ und $f in R$. Dann gilt 
 $
@@ -63,8 +67,12 @@ $
 
 #bold[Distributiviät:] Seien $f, g, h in R$.
 $
-(f otimes (g oplus h))(x) = f(x) dot (g oplus h)(x) = f(x) dot (g(x) + h(x)) = f(x) dot g(x) + f(x) dot h(x) = (f otimes g)(x) + (f otimes h)(x) = ((f otimes g) oplus (f otimes h))(x) 
+(f otimes (g oplus h))(x) &= f(x) dot (g oplus h)(x) \
+&= f(x) dot (g(x) + h(x)) \
+&= f(x) dot g(x) + f(x) dot h(x) \
+&= (f otimes g)(x) + (f otimes h)(x) \
+&= ((f otimes g) oplus (f otimes h))(x) 
 $
 
-Damit ist $(R, oplus, otimes)$ ein ablescher Ring mit Einslement.
+Damit ist $(R, oplus, otimes)$ ein abelscher Ring mit Einslement.
 #endproof

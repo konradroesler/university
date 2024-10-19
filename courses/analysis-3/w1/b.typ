@@ -1,5 +1,5 @@
-#import "../../utils/utils.typ": *
-#import "../../utils/template.typ": uni-assignment-template
+#import "../../../utils/utils.typ": *
+#import "../../../utils/template.typ": uni-assignment-template
 #show: doc => uni-assignment-template(
   title: [Teilaufgabe],
   author: [Konrad Rösler],
@@ -21,7 +21,6 @@ $f$ ist bijektiv.
 
 $
 chi_A = chi_B ==> forall x in Omega: chi_A (x) = chi_B (x) \
-==> forall x in Omega: (x in A <==> x in B) or (x in Omega without A <==> x in Omega without B) \
 ==> forall x in Omega: x in A <==> x in B ==> A = B
 $
 Also ist $f$ injektiv.
