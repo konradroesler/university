@@ -13,8 +13,6 @@
 
 $(R, oplus)$ ist eine ablesche Gruppe.
 
-#startproof
-
 #bold[Kommutativität:] Sei $f, g in h$
 $
 (f oplus g)(x) = f(x) + g(x) = g(x) + f(x) = (g oplus f)(x)
@@ -46,11 +44,7 @@ $
 $
 Da für $f(x) = 0$ gilt: $f(x) + f(x) = 0 + 0 = 0$ und für $f(x) = 1$ gilt $f(x) + f(x) = 1 + 1 = 0$.
 
-#endproof
-
 $(R, otimes)$ ist ein abelscher Monoid.
-
-#startproof
 
 #bold[Kommutativität:] Folgt aus der Kommutativität der Multiplikation auf $FF_2$, analog zur Addition.
 
@@ -63,8 +57,6 @@ $
 (e otimes f)(x) = e(x) dot f(x) = 1 dot f(x) = f(x) = f(x) dot 1 = f(x) dot e(x) = (f otimes e)(x)
 $
 
-#endproof
-
 #bold[Distributiviät:] Seien $f, g, h in R$.
 $
 (f otimes (g oplus h))(x) &= f(x) dot (g oplus h)(x) \
@@ -74,5 +66,5 @@ $
 &= ((f otimes g) oplus (f otimes h))(x) 
 $
 
-Damit ist $(R, oplus, otimes)$ ein abelscher Ring mit Einslement.
+Damit ist $(R, oplus, otimes)$ ein kommutativer Ring mit Einselement.
 #endproof

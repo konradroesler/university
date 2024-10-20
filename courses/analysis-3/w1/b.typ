@@ -10,7 +10,7 @@
 )
 
 $
-f: cal(P)(Omega) -> R, quad A -> chi_A
+f: frak(P)(Omega) -> R, quad A -> chi_A
 $
 
 $f$ ist bijektiv.
@@ -27,9 +27,11 @@ Also ist $f$ injektiv.
 
 #bold[Surjektiv:]
 
-Sei $g$ eine Funktion und $B subset R$ eine Menge. Für alle $x in Omega$: wenn $g(x) = 1$, dann ist $x in B$ und wenn $g(x) = 0$, dann ist $x in.not B$.
-
-Per Konstruktion gilt dann $f(B) = f = chi_B$. Somit ist $f$ surjektiv.
+Sei $g in f(frak(P)(Omega))$ eine Funktion. Sei die Menge $B subset Omega$ folgendermaßen definiert: 
+$
+forall x in Omega: (g(x) = 1 ==> x in B) and (g(x) = 0 ==> x in.not B)
+$
+Per Konstruktion gilt dann $f(B) = chi_B = g$. Somit ist $f$ surjektiv.
 
 Damit ist $f$ bijektiv.
 
