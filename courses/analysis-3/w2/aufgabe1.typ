@@ -41,32 +41,9 @@ Dies kann man induktiv für jede abzählbare Vereinigung fortführen. Damit ist 
 Da alle 3 Axiome der $sigma$-Algebra erfüllt sind ist $cal(A)_1$ eine $sigma$-Algebra.
 
 #bold[b)]
-$
-A_2 = { (A sect B) union (A' sect (Omega without B)) | A, A' in cal(A) } 
-$
 
-#bold[1)]
 
-$A_2$ ist nicht leer, denn für $A = emptyset in cal(A)$ und $A' = Omega in cal(A)$ und eine beliebiges $B in cal(P)(Omega)$ gilt 
-$
-(emptyset sect B) union (Omega sect (Omega without B)) = B union (Omega without B) = B
-$
-
-#bold[2)]
-
-Sei $C in cal(A)_2$, das heißt es gibt $A, A' in cal(A), B in cal(P)(Omega)$ mit 
-$
-C = (A sect B) union (A' sect (Omega without B))
-$
-Dann ist
-$
-Omega without C &= Omega without ((A sect B) union (A' sect (Omega without B))) \
-&= (Omega without (A sect B)) sect (Omega without (A' sect (Omega without B))) \
-&= ((Omega without A) union (Omega without B)) sect ((Omega without A') union (Omega without (Omega without B))) \ 
-&= ((Omega without A) union (Omega without B)) sect ((Omega without A') union B) \
-$
-
-#bold[3)]
+#bold[c)]
 
 Gegenbeispiel:
 
