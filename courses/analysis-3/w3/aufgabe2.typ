@@ -36,6 +36,8 @@ aber
 $
 sum_(k in NN^*) mu(A_k) = sum_(k in NN^*) 0 = 0
 $
+Insbesondere gilt $union.big_(k in NN^*) A_k = NN^* in cal(A)$, da $NN without NN^* = {0}$ endlich ist.
+
 Damit ist $mu$ ein Inhalt, aber kein Prämaß und auch kein Maß.
 
 = Teilaufgabe b)

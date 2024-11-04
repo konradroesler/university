@@ -17,7 +17,7 @@ mu_F ([a, b[) = F(b) - F(a)
 $
 Wir zeigen zuerst, dass $mu_F$ ein Inhalt ist
 
-#bold[1)] $mu_F (emptyset) = 0$ per Def?
+#bold[1)] $mu_F (emptyset) = 0$
 
 #bold[2)] Seien $A, B in frak(Q)$ disjunkte endliche Intervallsummen.
 
@@ -55,7 +55,7 @@ Damit ist $mu_F$ ein Inhalt auf $frak(Q)(RR)$.
 
 Da $mu_F$ ein Maß ist, gilt für jede beliebige endliche 1-dimensionale Quadersumme $A = union.big_(k = 1)^m [a_m, b_m[$ und $a_m, b_m in RR, a_m < b_m$ für alle $m$. Wir können wie in der Vorlesung besprochen annehmen, dass die Vereinigung disjunkt ist. Weiterhin ist $mu_F$ ein Inhalt und die Quadersumme endlich, es gilt also
 $
-mu_F (A) = mu_F (union.big_(k=1)^m [a_m, b_m[ = sum_(k = 1)^m mu_F ([a_m, b_m[)
+mu_F (A) = mu_F (union.big_(k=1)^m \[a_m, b_m \[ ) = sum_(k = 1)^m mu_F (\[a_m, b_m \[ )
 $
 $mu_F$ ist also über die gegebene Eigenschaft für ganz $frak(Q)(RR)$ definiert und somit eindeutig.
 
@@ -118,21 +118,29 @@ $
 
 #bold[Fall 1:] $a, b >= 0$
 $
-mu_F ([a, b[) = F(b) - F(a) = mu ([0, b[) - mu ([0, a[) = mu ([a, b[)
+mu_F ([a, b[) &= F(b) - F(a) \
+&= mu ([0, b[) - mu ([0, a[) \
+&= mu ([a, b[)
 $
 Denn es gilt 
 $
-mu ([a, b[) + mu ([0, a[) = mu ([0, a[ union [a, b[) = mu ([0, b[)
+mu ([a, b[) + mu ([0, a[) &= mu ([0, a[ union [a, b[) = mu ([0, b[)
 $
 
 #bold[Fall 2:] $a < 0, b >= 0$
 $
-mu_F ([a, b[) = F(b) - F(a) = mu ([0, b[) + mu ([a, 0[) = mu ([a,0[ union [0, b[) = mu ([a, b[)
+mu_F ([a, b[) &= F(b) - F(a) \
+&= mu ([0, b[) + mu ([a, 0[) \
+&= mu ([a,0[ union [0, b[) \
+&= mu ([a, b[)
 $
 
 #bold[Fall 3:] $a, b < 0$
 $
-mu_F ([a, b[) = F(b) - F(a) = - mu ([b, 0[) + mu ([a, 0[) = - mu ([b, 0[) + mu ([a, b[ union [b, 0[) = mu ([a, b[)
+mu_F ([a, b[) &= F(b) - F(a) \
+&= - mu ([b, 0[) + mu ([a, 0[) \
+&= - mu ([b, 0[) + mu ([a, b[ union [b, 0[) \
+&= mu ([a, b[)
 $
 
 Damit ist $mu = mu_F$ gezeigt.
@@ -143,7 +151,7 @@ Damit $mu$ linksseitig stetig ist, soll für eine Folge $x_k, k in NN^*$ mit $x_
 $
 lim_(k -> oo) F(x_k) = F(x)
 $
-#bold[Fall 1:] $x >= 0$. Dann gibt es ein Folgenglied, sodass alle folgenden Glieder positiv sind. Es genügt diese Folge mit positiven Gliedern zu betrachten.
+#bold[Fall 1:] $x > 0$. Es reicht streng monoton wachsende Folgen mit positiven Folgegliedern und $x_n -> x > 0$ zu betrachten. Dann gilt
 $
 lim_(k -> oo) F(x_k) &= lim_(k -> oo) mu ([0, x_k [) \
 &= sum_(k in NN^*, x_0=0) mu ([x_(k-1), x_k [) \
@@ -152,7 +160,7 @@ lim_(k -> oo) F(x_k) &= lim_(k -> oo) mu ([0, x_k [) \
 &= F(x)
 $
 
-#bold[Fall 2:] $x < 0$. Dann gibt es ein Folgenglied, sodass alle folgenden Glieder negativ sind. Es genügt diese Folge mit negativen Gliedern zu betrachten.
+#bold[Fall 2:] $x < 0$. Es reicht streng monoton wachsende Folgen mit negativen Folgegliedern und $x_n -> x < 0$ zu betrachten. Dann gilt 
 $
 lim_(k -> oo) F(x_k) &= - lim_(k -> oo) mu ([x_k, 0[) \
 &= - sum_(k in NN^*, x_0=0) mu ([x_k, x_(k-1) [) \
@@ -160,3 +168,9 @@ lim_(k -> oo) F(x_k) &= - lim_(k -> oo) mu ([x_k, 0[) \
 &= - mu ([x, 0[) \
 &= F(x)
 $
+
+Für eine streng monoton wachsende Folge mit $x_n -> 0$ gilt 
+$
+lim_(x_n arrow.tr 0) F(x_n) = - lim_(x_n arrow.tr 0) mu ([x, 0[) = - mu (emptyset) = 0
+$
+Damit ist $F$ linksseitig stetig.
