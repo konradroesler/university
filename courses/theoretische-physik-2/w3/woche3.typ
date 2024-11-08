@@ -11,15 +11,9 @@
 
 #bold[1.1)]
 
-Wir legen unser Koordinatensystem so, dass $A$ darin ruht. Dann bildet die Seite $a-b$ mit den Kurven des Lichts ein gleichschenkliges Dreieck. Es gilt 
-$
-2 e^2 = (a-b)^2 ==> e = (a - b)/sqrt(2)
-$
-Weiterhin ist die Höhe des Dreiecks 
-$
-d = (a-b)/2
-$
-und wir erhalten
+Wir legen unser Koordinatensystem so, dass $A$ darin ruht und berechnen das Raumzeit-Intervall zwischen den Ereignissen $q$ und $p$ aus der Perspektive von A.
+
+Wir erhalten
 $
 (Delta s)^2 &= c^2 t^2 = c^2 Delta t^2 - Delta x^2 \
 &= c^2 ((a+b)/2)^2 - c^2 ((a-b)/2)^2 \
@@ -31,7 +25,7 @@ $
 #bold[1.2)]
 
 $
-(Delta s_(q, p)^2 = c^2 t^2 < c^2 b^2 = (Delta s_(s, p))^2
+(Delta s_(q, p))^2 = c^2 t^2 = c^2 a b < c^2 b^2 = (Delta s_(s, p))^2
 $
 Der Abstand $(Delta s_(q, s))^2$ ist lichtartig und somit gilt $(Delta s_(q, s))^2 = 0$
 
