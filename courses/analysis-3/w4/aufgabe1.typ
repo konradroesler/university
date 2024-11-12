@@ -9,37 +9,28 @@
   doc
 )
 
+Wir zeigen per Gegenbeispiel, dass $eta$ kein äußeres Maß ist.
+
+Uns bereitet die $sigma$-subadditivität Probleme.
+
+Für $(A_k) in cal(P)(RR^n)$ soll gelten
 $
-eta(A) := lambda^n (macron(A))
+eta(union.big_(k in NN^*) A_k) = lambda^n (overline(union.big_(k in NN^*) A_k)) = lambda^n (union.big_(k in NN^*) overline(A_k)) = sum_(k in NN^*) lambda^n (overline(A_k)) = sum_(k in NN^*) eta(A_k)
 $
 
-#bold[1) leere Menge]
-
+Sei $A_k = {q_k}$ wobei $q_k$ die $k$-te mit dem Cantorschen Diagonalverfahren abgezählte rationale Zahl ist. Dann gilt 
 $
-eta(emptyset) = lambda^n (emptyset) = 0
+union.big_(k in NN^*) A_k = QQ
 $
-
-#bold[2) monoton]
-
-Davor: $lambda^n$ ist monoton. Sei $A subset B$, dann gilt
+und
 $
-lambda^n (A) <= lambda^n (A) + lambda^n (B without A) = lambda^n (A union (B without A)) = lambda^n (B) 
+union.big_(k in NN^*) overline(A_k) = QQ
 $
-Also ist $lambda^n$ monoton. Dann folgt $macron(A) subset macron(B)$ und somit
+weiterhin ist 
 $
-eta(A) = lambda^n (macron(A)) <= lambda^n (macron(B)) = eta(B)
+overline(QQ) = RR
 $
-
-#bold[3) $sigma$-subadditiv]
-
-Seien $A, B subset Omega$. Dann gilt 
+also gilt
 $
-eta(A union B) = lambda^n (overline(A union B)) = lambda^n (A union B) = lambda^n (A) + lambda^n (B) \ = lambda^n (macron(A)) + lambda^n (macron(B)) = eta(A) + eta(B)
+lambda^n (overline(union.big_(k in NN^*) A_k)) = lambda^n (RR) = oo != 0 = lambda^n (QQ) = lambda^n (union.big_(k in NN^*) overline(A_k))
 $
-
-Sei $(A_k)$ eine Folge mit $A_k subset RR^n$ ist borelsch. Dann gilt 
-$
-eta(union.big_(k in NN^*) A_k) = lambda^n (overline(union.big_(k in NN^*) A_k)) = lambda^n (union.big_(k in NN^*) A_k) = sum_(k in NN^*) A_k = sum_(k in NN^*) macron(A_k) = sum_(k in NN^*) eta(A_k)
-$
-
-Damit ist $eta$ ein äußeres Maß.

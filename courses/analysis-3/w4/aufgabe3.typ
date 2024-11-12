@@ -20,19 +20,43 @@ $frak(J)(RR^n)$ ist ein Mengenring:
 
 #bold[stabil bezüglich relativem Komplement]
 
-#text(fill: red)[geht nicht weil umschließung mittels quadersummen muss]
-
-Betrachte zwei Jordan-messbare Mengen $A, B$ dann gilt 
+Für zwei Jordan-messbare Mengen $A, B$ gilt
 $
-X without A subset B without A subset Y without A
+X_B without Y_A subset B without A subset Y_B without X_A
 $
-Und somit 
+Daraus folgt 
 $
-&lambda^n (Y without A) - lambda^n (X without A) < epsilon \
-&<==> lambda^n (Y without A) + lambda^n (A) - lambda^n (A) - lambda^n (X without A) < epsilon \
-&<==> lambda^n (Y) - lambda^n (X) < epsilon
+lambda^n (Y_B without X_A) - lambda^n (X_B without Y_A) &= lambda^n (Y_B) - lambda^n (Y_B sect X_A) - lambda^n (X_B) + lambda^n (X_B sect Y_A) \
+&= epsilon/2 + lambda^n (X_B sect Y_A) - lambda^n (Y_B sect X_A) \
+&<= epsilon/2 + lambda^n (Y_A sect Y_B) - lambda^n (X_A sect X_B) \
 $
-Also gilt $B without A$ 
+Wir überzeugen uns mit einem #bold[Venn-Diagramm] ganz fest davon, dass folgende Mengengleichheit gilt
+$
+(Y_A sect Y_B) without (X_A sect X_B) = ((Y_A without X_A) union (Y_B without X_B)) without ((Y_A symdif Y_B) without (X_A symdif X_B))
+$
+Dann gilt 
+$
+lambda^n (Y_A sect Y_B) - lambda^n (X_A sect X_B) &= lambda^n ((Y_A sect Y_B) without (X_A sect X_B)) \
+&= lambda^n (((Y_A without X_A) union (Y_B without X_B)) without ((Y_A symdif Y_B) without (X_A symdif X_B)) \
+&= lambda^n (Y_A without X_A) + lambda^n (Y_B without X_B) - lambda^n ((Y_A symdif Y_B) without (X_A symdif X_B)) \
+&< epsilon + epsilon - lambda^n ((Y_A symdif Y_B) without (X_A symdif X_B))
+$
+Wir überzeugen uns auch ganz fest davon, dass
+$
+(Y_A symdif Y_B) without (X_A symdif X_B) subset (Y_A without X_A) union (Y_B without X_B)
+$
+gilt weil $lambda^n$ subadditiv ist auch
+$
+lambda^n ((Y_A symdif Y_B) without (X_A symdif X_B) <= lambda^n ((Y_A without X_A) union (Y_B without X_B)) < 2 epsilon
+$
+$
+==> lambda^n (Y_A sect Y_B) - lambda^n (X_A sect X_B) < epsilon/2
+$
+Also ist
+$
+lambda^n (Y_B without X_A) - lambda^n (X_B without Y_A) <= epsilon
+$
+und somit ist $B without A$ Jordan-messbar.
 
 #bold[stabil bezüglich endlicher Vereinigung]
 
@@ -107,7 +131,7 @@ lambda^n (macron(A)) - lambda^n (A^compose) = lambda^n (A union diff A) - lambda
 $
 Damit ist $A$ Lebesgue-messbar.
 
-"$==>$": #text(fill: red)[Zusatzannahme: für $X subset A subset Y$ gilt $X subset A^compose subset A subset macron(A) subset Y$]
+"$==>$": 
 
 Angenommen $diff A$ sein kein Nullmenge, dann gilt $lambda^n (diff A) = epsilon$. Weitherhin gilt 
 $
