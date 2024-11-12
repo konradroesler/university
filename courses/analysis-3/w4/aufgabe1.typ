@@ -11,7 +11,7 @@
 
 Wir zeigen per Gegenbeispiel, dass $eta$ kein äußeres Maß ist.
 
-Uns bereitet die $sigma$-subadditivität Probleme.
+Uns bereitet die $sigma$-Subadditivität Probleme.
 
 Für $(A_k) in cal(P)(RR^n)$ soll gelten
 $
@@ -34,3 +34,5 @@ also gilt
 $
 lambda^n (overline(union.big_(k in NN^*) A_k)) = lambda^n (RR) = oo != 0 = lambda^n (QQ) = lambda^n (union.big_(k in NN^*) overline(A_k))
 $
+
+Damit ist die $sigma$-Subadditivität verletzt und $eta$ ist kein äußeres Maß.
