@@ -1,0 +1,12 @@
+#import "utils.typ": *
+#import "template.typ": uni-assignment-template
+#show: doc => uni-assignment-template(
+  title: [Aufgabe],
+  author: [Konrad Rösler],
+  module-name: [Analysis III],
+  sheet-number: [5],
+  problem-number: [1],
+  doc
+)
+
+= 
