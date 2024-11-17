@@ -3,8 +3,6 @@
 #let uni-assignment-template(
   title: [Title],
   author: [Author],
-  module-name: [Course Name],
-  sheet-number: [Sheet Number],
   problem-number: [Problem Number],
   body
 ) = {
@@ -43,7 +41,7 @@
           //No header on first page
           return
         } else {
-          smallcaps[#title #problem-number] + h(1fr) + h(1fr) + smallcaps[#author]
+          smallcaps[#title] + h(1fr) + h(1fr) + smallcaps[#author]
         }
       }
     ),
@@ -56,7 +54,7 @@
         loc,
       )
       
-        smallcaps[#module-name] + h(1fr) + str(counter(page).at(loc).at(0)) + h(1fr) + smallcaps[Blatt ] + smallcaps[#sheet-number] + smallcaps[, Aufgabe ] + smallcaps[ #problem-number]
+        smallcaps[#module-name] + h(1fr) + str(counter(page).at(loc).at(0)) + h(1fr)
       }
     ),
   ) 
@@ -106,7 +104,7 @@
   [
     #set align(center )
     #text(size: 30pt)[
-      #pad(top: 1em, bottom: -5mm, [#title #problem-number])
+      #pad(top: 1em, bottom: -5mm, [#title])
     ]
     #text(size: 16pt)[
       #pad(top: 0em, bottom: 0em, author)
