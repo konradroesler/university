@@ -27,4 +27,17 @@ folgt, dass $C$ eine Nullmenge ist.
 
 = $C$ ist überabzählbar
 
-2
+Dazu nutzen wir eine alternative Charakterisierung des Cantorschen Diskontinuums. Jede reelle Zahl $x in [0, 1]$ lässt sich zur Basis 3 darstellen. Dann sind die Elemente von $C$ genau die Zahlen, dessen Darstellung nur die Ziffern 0 und 2 enthält.
+
+Wir führen nun einen Widerspruchsbeweis: 
+
+Angenommen $C$ ist abzählbar, dann gibt es eine Folge $(c_k)$ bestehend aus allen Elementen in $C$. Bezeichne $c_(k i)$ als die $i$-te Ziffer nach dem Komma von $c_k$, $c_(k i) in {0,1,2}$.
+
+Sei $c' in [0, 1]$ dann die reelle Zahl, die folgendermaßen konstruiert wird:
+
+$c'_i$ ist 0, wenn $c'_(i i)$ gleich 2 ist und $c'_i$ ist 2, wenn $c'_(i i)$ gleich 0 ist.
+
+Dann ist $c'$ per Konstruktion verschieden zu jedem Folgeglied, aber auch in $C$ enthalten. Somit enthält $(c_k)$ nicht alle Elemente von $C$. Dies ist ein Widerspruch zur Abzählbarkeit von $C$. 
+
+Also ist $C$ überabzählbar.
+
