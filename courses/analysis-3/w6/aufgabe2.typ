@@ -31,7 +31,7 @@ abs(a_k) = abs(integral_(k pi)^((k+1) pi) dd(u) sin(u) 1/(alpha u^((alpha-1)/alp
 $
 Damit ist $abs(a_k)$ monoton fallend. 
 $
-0<a_k = integral_(k pi)^((k+1)pi) dd(u) sin(u) 1/(alpha u^((alpha-1)/alpha)) = c_1 integral_(k pi)^((k+1) pi) dd(u) sin(u) \
+a_k = integral_(k pi)^((k+1)pi) dd(u) sin(u) 1/(alpha u^((alpha-1)/alpha)) = c_1 integral_(k pi)^((k+1) pi) dd(u) sin(u) \
 = - c_1 integral_((k+1) pi)^((k+2) pi) dd(u) sin(u)  = - c_1 c_2 integral_((k+1) pi)^((k+2) pi) dd(u) sin(u) 1/(alpha u^((alpha-1)/alpha)) = - c_1 c_2 a_(k+1)
 $
 Wobei $c_1, c_2 in RR^+$. Diese können wir finden, da $1/(alpha u^((alpha-1)/alpha)) > 0$ für alle $u in RR$ gilt. Also ist $a_k$ alternierend.

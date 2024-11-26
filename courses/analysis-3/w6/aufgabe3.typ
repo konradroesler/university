@@ -9,15 +9,18 @@
   doc
 )
 
-Betrachte die Funktionen
+Betrachte die Funktionen 
 $
-f_k := c_k chi_Q_k
+F = { f in cal(L)^1 (RR^n) | f = sum_(k = 1)^m c_k chi_Q_k "mit" c_k in QQ, Q_k in frak(Q)(RR^n), m in NN }
 $
-Wobei $c_k$ die $k$-te durch das erste Cantorsche Diagonalargument abgezählte rationale Zahl ist und $Q_k$ der Quader mit rationalen Eckpunkten $c_k$ bzw. $-c_k$. $Q_k$ hat also Kantenlänge $2 c_k$. Dann definieren wir unseren Kandidaten mit 
+wobei
 $
-frak(f) = {f_k | k in NN^*}
+frak(Q)(RR^n) = { times.big_(i = 1)^n \[a_i, b_i\[ space | n in NN, a_i, b_i in QQ } 
 $
+Diese Menge ist abzählbar, $times.big_(k = 1)^m (QQ times frak(Q)(QQ^n))$ ist eine endlich Anwendung des kartesischen Produktes abzählbarer Mengen und deswegen wieder abzählbar und 
+$
+(c_1, Q_1) times ... times (c_m, Q_m) arrow.bar sum_(k = 1)^m c_k Q_k
+$
+ist eine surjektive Abbildung.
 
-Per Konstruktion ist die Menge dieser Funktionen abzählbar.
-
-Es bleibt zu zeigen, dass $frak(f)$ dicht in $RR^n$ liegt. 
+$QQ^n$ liegt dicht in $RR^n$, also gilt $angle.l frak(Q)(QQ^n) angle.r^sigma = frak(Q)(RR^n)$. Dann können wir mit 48.6 und 48.9 aussagen, dass $F = cal(T)_0 (QQ^n)$ dicht in $cal(L)^1 (RR^n)$ bezüglich $norm(space)_(cal(L)^1)$ liegt.
