@@ -108,3 +108,4 @@ Da $B_1$ in keiner Gleichung auftritt wird auch keine Bedingung an $B_1$ gestell
 $
 va(E) = (- (m alpha)/e, 0, 0) wide va(B) = (beta, 0, 0) quad "mit" beta in RR
 $
+Mit diesem elektrischen und magnetischen Feld ist die konstante Beschleunigung eine Lösung der Bewegungsgleichung Gl. 1.
