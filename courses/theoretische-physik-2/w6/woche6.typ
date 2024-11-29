@@ -13,9 +13,38 @@
 
 = Aufgabe 1.1)
 
-= Aufgabe 1.2)
-
-= Aufgabe 1.3)
+Wir berechnen zuerst einen Ausdruck für $u^mu$
+$
+u^mu &= 1/sqrt(dot(x)^2) dv(x^mu, t) \
+&= c/sqrt(c^2 - abs(va(v))^2) dv(x^mu, t) \
+&= 1/sqrt(1 - abs(va(v))^2/c^2) dv(x^mu, t) \
+&= gamma dv(x^mu, t) \
+&= (gamma c, gamma va(v)) 
+$
+Und können dann einen Ausdruck für $a^mu$ finden
+$
+a^mu &= c/sqrt(dot(x)^2) dv(u^mu, t) \
+&= gamma dv(u^mu, t) \ 
+&= gamma ( dv(gamma, t) c, dv(gamma, t) va(v) + gamma va(a)) 
+&= star
+$
+Zwischenrechnung: $dv(gamma, t)$
+$
+dv(gamma,  t) &= dv(, t) (1-abs(va(v))^2/c^2)^(-1/2) \
+&= -1/2 (1-abs(va(v))^2/c^2)^(-3/2) dot (-2 va(v)/c^2) dot va(a) \
+&= gamma^3/c^2 va(v) dot va(a)
+$
+Einsetzen ergibt
+$
+star &= (gamma^4/c^2 (va(v) dot va(a)), gamma^4/c^2 (va(v) dot va(a)) dot va(v) + gamma^2 va(a))
+$ 
+Anschließend setzen wir in Gl. 1 ein und setzten wie verlangt $mu = 0$
+$
+&m a^0 = e/c F^(0 nu) u^nu \
+==> &m gamma^4 (va(v) dot va(a)) = e gamma va(E) dot va(v) \
+==> &e va(E) dot va(v) + m gamma^3 va(a) dot va(v) = 0 \
+==> &va(E) = - (m gamma^3)/e va(a) quad "oder" quad va(a) = - e/(m gamma^3) va(E)
+$
 
 = Aufgabe 2.1)
 
