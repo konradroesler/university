@@ -105,10 +105,10 @@
   // Title page 
   [
     #set align(center )
-    #text(size: 30pt)[
+    #text(size: 26pt)[
       #pad(top: 1em, bottom: -5mm, [#title #problem-number])
     ]
-    #text(size: 16pt)[
+    #text(size: 14pt)[
       #pad(top: 0em, bottom: 0em, author)
     ]
     #v(0mm)

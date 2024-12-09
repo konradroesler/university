@@ -82,9 +82,9 @@ l_"ges" = l_"Faden" + l_0
 $
 Dabei ist $l_0$ die zustätzliche Entfernung vom Ende des Fadens zum Schwerpunkt des schwingenden Objekts. Diese Länge $l_0$ wird geschätzt:
 $
-l_0 = (l_(0, "schätz") plus.minus Delta l_(0, "schätz")) = 20"cm" plus.minus 1"cm" 
+l_0 = (l_(0, "schätz") plus.minus Delta l_(0, "schätz")) = 15"cm" plus.minus 1"cm" 
 $
-Eine weitere Unsicherheit sind die systematischen Unsicherheiten in der Zeit- und Längenmessung. Die systematische Unsicherheit des verwendeten Metermaßes ist nicht-messbar gering. Die Unsicherheit der Stoppuhr lässt sich ebenfalls nicht mit bloßem Auge messen.
+Eine weitere Unsicherheit sind die systematischen Unsicherheiten in der Zeit- und Längenmessung. 
 
 Mit einem messfähigen Versuchsaufbau gilt es nun die Messung konsistent und genau zu halten. Dies wird im nächsten Abschnitt diskutiert.
 
@@ -94,8 +94,20 @@ Da die Durchführung nicht vollständig automatisiert ist, muss darauf geachtet 
 
 Aufgrund der direkten Abhängigkeit zwischen der Gravitationskonstante $g$ und der Periodendauere $T$ sowie der Pendellänge $l_"ges"$, ist es essentiell diese beiden Größen möglichst genau zu bestimmen, um infolgedessen einen möglichst genauen Wert für die Gravitationskonstante zu erhalten.
 
+= Experimentelle Bestimmung der Periodendauer
+
+Die Rohdaten werden unter Verwendung der Stoppuhr eines Mobiltelefons freiäugig gemessen. Dabei wird der Nulldurchgang mit einem geeigneten Gegenstand gekennzeichnet. Das Pendel wird zuerst in Schwingung versetzt und anschließend gemessen.
+
+== Mittelwert und statistische Messunsicherheit von $T$ 
+
+Bei der Messung der Periodendauer treten Messunsicherheiten auf. Diese können für genug Messungen der Periodendauer statistisch ausgewertet werden. Daher ist es sinnvoll, $n >= 6$ Messungen durchzuführen.
+
 = Auswertung
 
 = Fazit
 
 = Anhang
+
+#figure(
+
+)
