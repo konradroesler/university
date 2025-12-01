@@ -1,0 +1,21 @@
+1) a)
+
+i) false.
+
+ii) X = boromir.
+
+iii) true.
+
+iv) true.
+
+v) 
+Y = boromir,
+X = faramir.
+
+vi) true.
+
+vii) 
+X = freunde(sam, frodo),
+Y = frodo.
+
+

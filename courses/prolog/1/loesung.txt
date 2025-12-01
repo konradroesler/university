@@ -1,0 +1,25 @@
+Konrad Rösler, 636812
+
+2)
+
+i) false.
+ii) false.
+iii)
+X = gandalf ;
+X = sam.
+iv) true.
+v) true.
+vi) 
+X = frodo ;
+X = aragon ;
+X = gandalf ;
+X = sam.
+
+3)
+X = frodo ;
+X = aragon ;
+X = saruman ;
+X = gandalf ;
+X = sam.
+
+Begründung: Saruman ist jetzt auch weißer Zauberer, also ist Saruman auch Freund von Frodo, also ist er in der Ringgemeinschaft, also ist er Feind von Sauron.
