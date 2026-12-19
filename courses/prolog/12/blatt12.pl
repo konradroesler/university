@@ -1,4 +1,4 @@
-matnr(636812).
+matnr(638375).
 
 :- use_module(tseitin, [tseitin/2]).
 :- use_module(al_nf, [al2nnf/2, al2menge/2]).
